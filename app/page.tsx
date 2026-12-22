@@ -6,6 +6,7 @@ import ODataDemo from "@/components/ODataDemo";
 import WebhookDemo from "@/components/WebhookDemo";
 import RabbitDemo from "@/components/RabbitDemo";
 import SmtpDemo from "@/components/SmtpDemo";
+import WelcomeNotice from "@/components/WelcomeNotice";
 import { Section, Badge } from "@/components/ui";
 import { usesDatabase } from "@/lib/store";
 import { rabbitConfigured } from "@/lib/rabbit";
@@ -30,6 +31,7 @@ export default function Home() {
 
   return (
     <>
+      <WelcomeNotice />
       <header className="sticky top-0 z-20 bg-clap shadow-md">
         <div className="mx-auto flex max-w-6xl items-center gap-6 px-4 py-2.5 sm:px-6">
           <a href="#top" className="flex items-center gap-3">
